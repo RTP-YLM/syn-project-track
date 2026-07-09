@@ -1,0 +1,508 @@
+{
+  "workspace_settings": {
+    "label": "การตั้งค่าเวิร์กสเปซ",
+    "page_label": "{workspace} - การตั้งค่าทั่วไป",
+    "key_created": "สร้างคีย์แล้ว",
+    "copy_key": "คัดลอกและบันทึกคีย์ลับนี้ใน Plane Pages คุณจะไม่สามารถดูคีย์นี้ได้อีกหลังจากกด ปิด ไฟล์ CSV ที่มีคีย์นี้ได้ถูกดาวน์โหลดแล้ว",
+    "token_copied": "คัดลอกโทเคนไปยังคลิปบอร์ดแล้ว",
+    "settings": {
+      "general": {
+        "title": "ทั่วไป",
+        "upload_logo": "อัปโหลดโลโก้",
+        "edit_logo": "แก้ไขโลโก้",
+        "name": "ชื่อเวิร์กสเปซ",
+        "company_size": "ขนาดบริษัท",
+        "url": "URL เวิร์กสเปซ",
+        "workspace_timezone": "เขตเวลาของเวิร์กสเปซ",
+        "update_workspace": "อัปเดตเวิร์กสเปซ",
+        "delete_workspace": "ลบเวิร์กสเปซนี้",
+        "delete_workspace_description": "เมื่อลบเวิร์กสเปซ ข้อมูลและทรัพยากรทั้งหมดในเวิร์กสเปซนั้นจะถูกลบออกอย่างถาวรและไม่สามารถกู้คืนได้",
+        "delete_btn": "ลบเวิร์กสเปซนี้",
+        "delete_modal": {
+          "title": "คุณแน่ใจหรือไม่ว่าต้องการลบเวิร์กสเปซนี้?",
+          "description": "คุณมีการทดลองใช้งานที่ยังเปิดใช้งานอยู่กับหนึ่งในแผนแบบชำระเงินของเรา กรุณายกเลิกก่อนเพื่อดำเนินการต่อ",
+          "dismiss": "ปิด",
+          "cancel": "ยกเลิกการทดลองใช้",
+          "success_title": "ลบเวิร์กสเปซแล้ว",
+          "success_message": "คุณจะถูกนำไปยังหน้าโปรไฟล์ของคุณในไม่ช้า",
+          "error_title": "ไม่สำเร็จ",
+          "error_message": "กรุณาลองอีกครั้ง"
+        },
+        "errors": {
+          "name": {
+            "required": "ต้องระบุชื่อ",
+            "max_length": "ชื่อเวิร์กสเปซต้องไม่เกิน 80 ตัวอักษร"
+          },
+          "company_size": {
+            "required": "ต้องระบุขนาดบริษัท",
+            "select_a_range": "เลือกขนาดองค์กร"
+          }
+        }
+      },
+      "members": {
+        "title": "สมาชิก",
+        "add_member": "เพิ่มสมาชิก",
+        "pending_invites": "คำเชิญที่รอดำเนินการ",
+        "invitations_sent_successfully": "ส่งคำเชิญสำเร็จแล้ว",
+        "leave_confirmation": "คุณแน่ใจหรือไม่ว่าต้องการออกจากเวิร์กสเปซ? คุณจะไม่สามารถเข้าถึงเวิร์กสเปซนี้ได้อีก การดำเนินการนี้ไม่สามารถย้อนกลับได้",
+        "details": {
+          "full_name": "ชื่อเต็ม",
+          "display_name": "ชื่อที่แสดง",
+          "email_address": "ที่อยู่อีเมล",
+          "account_type": "ประเภทบัญชี",
+          "authentication": "การยืนยันตัวตน",
+          "joining_date": "วันที่เข้าร่วม"
+        },
+        "modal": {
+          "title": "เชิญผู้คนมาร่วมงาน",
+          "description": "เชิญผู้คนมาร่วมงานในเวิร์กสเปซของคุณ",
+          "button": "ส่งคำเชิญ",
+          "button_loading": "กำลังส่งคำเชิญ",
+          "placeholder": "name@company.com",
+          "errors": {
+            "required": "เราต้องการที่อยู่อีเมลเพื่อเชิญพวกเขา",
+            "invalid": "อีเมลไม่ถูกต้อง"
+          }
+        }
+      },
+      "billing_and_plans": {
+        "heading": "การเรียกเก็บเงินและแผน",
+        "description": "เลือกแผนของคุณ จัดการการสมัครสมาชิก และอัปเกรดได้อย่างง่ายดายเมื่อความต้องการของคุณเติบโตขึ้น",
+        "title": "การเรียกเก็บเงินและแผน",
+        "current_plan": "แผนปัจจุบัน",
+        "free_plan": "คุณกำลังใช้แผนฟรีอยู่ในขณะนี้",
+        "view_plans": "ดูแผนทั้งหมด"
+      },
+      "exports": {
+        "heading": "การส่งออก",
+        "description": "ส่งออกข้อมูลโปรเจกต์ของคุณในรูปแบบต่าง ๆ และเข้าถึงประวัติการส่งออกพร้อมลิงก์ดาวน์โหลด",
+        "title": "การส่งออก",
+        "exporting": "กำลังส่งออก",
+        "previous_exports": "การส่งออกก่อนหน้า",
+        "export_separate_files": "ส่งออกข้อมูลเป็นไฟล์แยกกัน",
+        "exporting_projects": "กำลังส่งออกโปรเจกต์",
+        "format": "รูปแบบ",
+        "filters_info": "ใช้ตัวกรองเพื่อส่งออกงานที่เจาะจงตามเกณฑ์ของคุณ",
+        "modal": {
+          "title": "ส่งออกไปยัง",
+          "toasts": {
+            "success": {
+              "title": "ส่งออกสำเร็จ",
+              "message": "คุณจะสามารถดาวน์โหลด {entity} ที่ส่งออกได้จากการส่งออกก่อนหน้า"
+            },
+            "error": {
+              "title": "ส่งออกล้มเหลว",
+              "message": "การส่งออกไม่สำเร็จ กรุณาลองใหม่อีกครั้ง"
+            }
+          }
+        }
+      },
+      "webhooks": {
+        "heading": "เว็บฮุก",
+        "description": "แจ้งเตือนบริการภายนอกโดยอัตโนมัติเมื่อเกิดเหตุการณ์ในโปรเจกต์",
+        "title": "เว็บฮุก",
+        "add_webhook": "เพิ่มเว็บฮุก",
+        "modal": {
+          "title": "สร้างเว็บฮุก",
+          "details": "รายละเอียดเว็บฮุก",
+          "payload": "Payload URL",
+          "question": "คุณต้องการให้เหตุการณ์ใดกระตุ้นเว็บฮุกนี้?",
+          "error": "ต้องระบุ URL"
+        },
+        "secret_key": {
+          "title": "คีย์ลับ",
+          "message": "สร้างโทเคนเพื่อเข้าสู่ระบบสำหรับ payload ของเว็บฮุก"
+        },
+        "options": {
+          "all": "ส่งทุกอย่างให้ฉัน",
+          "individual": "เลือกเหตุการณ์แต่ละรายการ"
+        },
+        "toasts": {
+          "created": {
+            "title": "สร้างเว็บฮุกแล้ว",
+            "message": "สร้างเว็บฮุกสำเร็จแล้ว"
+          },
+          "not_created": {
+            "title": "ไม่ได้สร้างเว็บฮุก",
+            "message": "ไม่สามารถสร้างเว็บฮุกได้"
+          },
+          "updated": {
+            "title": "อัปเดตเว็บฮุกแล้ว",
+            "message": "อัปเดตเว็บฮุกสำเร็จแล้ว"
+          },
+          "not_updated": {
+            "title": "ไม่ได้อัปเดตเว็บฮุก",
+            "message": "ไม่สามารถอัปเดตเว็บฮุกได้"
+          },
+          "removed": {
+            "title": "ลบเว็บฮุกแล้ว",
+            "message": "ลบเว็บฮุกสำเร็จแล้ว"
+          },
+          "not_removed": {
+            "title": "ไม่ได้ลบเว็บฮุก",
+            "message": "ไม่สามารถลบเว็บฮุกได้"
+          },
+          "secret_key_copied": {
+            "message": "คัดลอกคีย์ลับไปยังคลิปบอร์ดแล้ว"
+          },
+          "secret_key_not_copied": {
+            "message": "เกิดข้อผิดพลาดขณะคัดลอกคีย์ลับ"
+          }
+        }
+      },
+      "api_tokens": {
+        "heading": "โทเคนการเข้าถึง",
+        "description": "สร้างโทเคน API ที่ปลอดภัยเพื่อเชื่อมข้อมูลของคุณกับระบบและแอปพลิเคชันภายนอก",
+        "title": "โทเคนการเข้าถึง",
+        "add_token": "เพิ่มโทเคนการเข้าถึง",
+        "create_token": "สร้างโทเคน",
+        "never_expires": "ไม่มีวันหมดอายุ",
+        "generate_token": "สร้างโทเคน",
+        "generating": "กำลังสร้าง",
+        "delete": {
+          "title": "ลบโทเคนการเข้าถึง",
+          "description": "แอปพลิเคชันใด ๆ ที่ใช้โทเคนนี้จะไม่สามารถเข้าถึงข้อมูล Plane ได้อีกต่อไป การดำเนินการนี้ไม่สามารถย้อนกลับได้",
+          "success": {
+            "title": "สำเร็จ!",
+            "message": "ลบโทเคนสำเร็จแล้ว"
+          },
+          "error": {
+            "title": "เกิดข้อผิดพลาด!",
+            "message": "ไม่สามารถลบโทเคนได้"
+          }
+        }
+      },
+      "integrations": {
+        "title": "อินทิเกรชัน",
+        "heading": "อินทิเกรชัน",
+        "description": "เชื่อมต่อกับเครื่องมือและบริการยอดนิยมเพื่อซิงค์งานของคุณทั่วทั้งระบบนิเวศการทำงาน",
+        "page_title": "ทำงานกับข้อมูล Plane ของคุณในแอปที่มีอยู่หรือแอปของคุณเอง",
+        "page_description": "ดูอินทิเกรชันทั้งหมดที่ใช้งานโดยเวิร์กสเปซนี้หรือโดยคุณ"
+      },
+      "imports": {
+        "title": "การนำเข้า",
+        "heading": "การนำเข้า",
+        "description": "เชื่อมต่อและนำเข้าข้อมูลจากเครื่องมือจัดการโปรเจกต์ที่คุณใช้อยู่เพื่อปรับปรุงการทำงานของคุณ"
+      },
+      "worklogs": {
+        "title": "บันทึกการทำงาน",
+        "heading": "บันทึกการทำงาน",
+        "description": "ดาวน์โหลดบันทึกการทำงานหรือไทม์ชีตสำหรับใครก็ได้ในโปรเจกต์ใดก็ได้"
+      },
+      "group_syncing": {
+        "title": "การซิงค์กลุ่ม",
+        "heading": "การซิงค์กลุ่ม",
+        "description": "เชื่อมโยงกลุ่มของผู้ให้บริการยืนยันตัวตนกับโปรเจกต์และบทบาท การเข้าถึงของผู้ใช้จะอัปเดตโดยอัตโนมัติเมื่อสมาชิกในกลุ่มเปลี่ยนแปลงใน IdP ของคุณ ช่วยลดความยุ่งยากในการเริ่มงานและการออกจากงาน",
+        "enable": {
+          "title": "เปิดใช้งานการซิงค์กลุ่ม",
+          "description": "เพิ่มผู้ใช้ในโปรเจกต์โดยอัตโนมัติตามกลุ่มของผู้ให้บริการยืนยันตัวตน"
+        },
+        "config": {
+          "title": "กำหนดค่าการซิงค์กลุ่ม",
+          "description": "ตั้งค่าวิธีการแมปกลุ่มของผู้ให้บริการยืนยันตัวตนกับโปรเจกต์และบทบาท",
+          "sync_on_login": {
+            "title": "ซิงค์เมื่อเข้าสู่ระบบ",
+            "description": "อัปเดตสมาชิกในกลุ่มและการเข้าถึงโปรเจกต์เมื่อผู้ใช้เข้าสู่ระบบ"
+          },
+          "sync_offline": {
+            "title": "การซิงค์แบบออฟไลน์",
+            "description": "รันการซิงค์ทุกหกชั่วโมงโดยอัตโนมัติ โดยไม่ต้องรอให้ผู้ใช้เข้าสู่ระบบ"
+          },
+          "auto_remove": {
+            "title": "ลบอัตโนมัติ",
+            "description": "ลบผู้ใช้ออกจากโปรเจกต์โดยอัตโนมัติเมื่อไม่ตรงกับกลุ่มอีกต่อไป"
+          },
+          "group_attribute_key": {
+            "title": "คีย์แอตทริบิวต์ของกลุ่ม",
+            "description": "แอตทริบิวต์ของผู้ให้บริการยืนยันตัวตนที่ใช้ระบุและซิงค์กลุ่มผู้ใช้",
+            "placeholder": "กลุ่ม"
+          }
+        },
+        "group_mapping": {
+          "title": "การแมปกลุ่ม",
+          "description": "เชื่อมโยงกลุ่มของผู้ให้บริการยืนยันตัวตนกับโปรเจกต์และบทบาท",
+          "button_text": "เพิ่มการซิงค์กลุ่มใหม่"
+        },
+        "toast": {
+          "updating": "กำลังอัปเดตฟีเจอร์การซิงค์กลุ่ม",
+          "success": "อัปเดตฟีเจอร์การซิงค์กลุ่มสำเร็จแล้ว",
+          "error": "อัปเดตฟีเจอร์การซิงค์กลุ่มไม่สำเร็จ!"
+        },
+        "delete_modal": {
+          "title": "ลบการซิงค์กลุ่ม",
+          "content": "ผู้ใช้ใหม่จากกลุ่มผู้ให้บริการยืนยันตัวตนนี้จะไม่ถูกเพิ่มเข้าโปรเจกต์อีกต่อไป ผู้ใช้ที่เพิ่มไปแล้วจะยังคงมีบทบาทเดิมของตน"
+        },
+        "modal": {
+          "idp_group_name": {
+            "text": "กลุ่มผู้ใช้",
+            "required": "ต้องระบุกลุ่มผู้ใช้",
+            "placeholder": "ป้อนชื่อกลุ่ม IdP"
+          },
+          "project": {
+            "text": "โปรเจกต์",
+            "required": "ต้องระบุโปรเจกต์",
+            "placeholder": "เลือกโปรเจกต์"
+          },
+          "default_role": {
+            "text": "บทบาทในโปรเจกต์",
+            "required": "ต้องระบุบทบาทในโปรเจกต์",
+            "placeholder": "เลือกบทบาทในโปรเจกต์"
+          }
+        }
+      },
+      "identity": {
+        "title": "ข้อมูลระบุตัวตน",
+        "heading": "ข้อมูลระบุตัวตน",
+        "description": "กำหนดค่าโดเมนของคุณและเปิดใช้งานระบบเข้าสู่ระบบครั้งเดียว"
+      },
+      "project_states": {
+        "title": "สถานะโปรเจกต์",
+        "heading": "ดูภาพรวมความคืบหน้าของทุกโปรเจกต์",
+        "description": "สถานะโปรเจกต์เป็นฟีเจอร์เฉพาะของ Plane สำหรับติดตามความคืบหน้าของโปรเจกต์ทั้งหมดของคุณด้วยคุณสมบัติของโปรเจกต์ใดก็ได้",
+        "go_to_settings": "ไปที่การตั้งค่า"
+      },
+      "projects": {
+        "title": "โปรเจกต์",
+        "description": "จัดการสถานะโปรเจกต์ และเปิดใช้งานป้ายกำกับโปรเจกต์ รวมถึงการกำหนดค่าอื่น ๆ",
+        "tabs": {
+          "states": "สถานะโปรเจกต์",
+          "labels": "ป้ายกำกับโปรเจกต์"
+        }
+      },
+      "templates": {
+        "title": "เทมเพลต",
+        "heading": "เทมเพลต",
+        "description": "ประหยัดเวลา 80% ที่ใช้ในการสร้างโปรเจกต์ งาน และเพจ เมื่อคุณใช้เทมเพลต"
+      },
+      "relations": {
+        "title": "ความสัมพันธ์",
+        "heading": "ความสัมพันธ์",
+        "description": "สร้างและจัดการประเภทความสัมพันธ์ที่เชื่อมโยงงานทั่วทั้งเวิร์กสเปซของคุณ"
+      },
+      "cancel_trial": {
+        "title": "ยกเลิกการทดลองใช้ของคุณก่อน",
+        "description": "คุณมีการทดลองใช้งานที่ยังเปิดใช้งานอยู่กับหนึ่งในแผนแบบชำระเงินของเรา กรุณายกเลิกก่อนเพื่อดำเนินการต่อ",
+        "dismiss": "ปิด",
+        "cancel": "ยกเลิกการทดลองใช้",
+        "cancel_success_title": "ยกเลิกการทดลองใช้แล้ว",
+        "cancel_success_message": "ตอนนี้คุณสามารถลบเวิร์กสเปซได้แล้ว",
+        "cancel_error_title": "ไม่สำเร็จ",
+        "cancel_error_message": "กรุณาลองอีกครั้ง"
+      },
+      "applications": {
+        "internal": "ภายใน",
+        "title": "แอปพลิเคชัน",
+        "applicationId_copied": "คัดลอกรหัสแอปพลิเคชันไปยังคลิปบอร์ดแล้ว",
+        "clientId_copied": "คัดลอก Client ID ไปยังคลิปบอร์ดแล้ว",
+        "clientSecret_copied": "คัดลอก Client Secret ไปยังคลิปบอร์ดแล้ว",
+        "third_party_apps": "แอปจากบุคคลที่สาม",
+        "your_apps": "แอปของคุณ",
+        "connect": "เชื่อมต่อ",
+        "connected": "เชื่อมต่อแล้ว",
+        "disconnect": "ยกเลิกการเชื่อมต่อ",
+        "install": "ติดตั้ง",
+        "installed": "ติดตั้งแล้ว",
+        "configure": "กำหนดค่า",
+        "app_available": "คุณได้ทำให้แอปนี้พร้อมใช้งานกับเวิร์กสเปซ Plane แล้ว",
+        "app_credentials_regenrated": {
+          "title": "สร้างข้อมูลรับรองแอปใหม่สำเร็จแล้ว",
+          "description": "แทนที่ client secret ในทุกที่ที่ใช้งาน secret เดิมจะไม่สามารถใช้งานได้อีกต่อไป"
+        },
+        "app_created": {
+          "title": "สร้างแอปสำเร็จแล้ว",
+          "description": "ใช้ข้อมูลรับรองเพื่อติดตั้งแอปในเวิร์กสเปซ Plane"
+        },
+        "installed_apps": "แอปที่ติดตั้งแล้ว",
+        "all_apps": "แอปทั้งหมด",
+        "internal_apps": "แอปภายใน",
+        "app_name_title": "ชื่อแอป",
+        "app_description_title": {
+          "label": "คำอธิบายแบบยาว",
+          "placeholder": "เขียนคำอธิบายแบบยาวสำหรับมาร์เก็ตเพลส กด '/' เพื่อใช้คำสั่ง"
+        },
+        "authorization_grant_type": {
+          "title": "ประเภทการเชื่อมต่อ",
+          "description": "เลือกว่าแอปของคุณควรติดตั้งครั้งเดียวสำหรับเวิร์กสเปซ หรือให้ผู้ใช้แต่ละคนเชื่อมต่อบัญชีของตนเอง"
+        },
+        "website": {
+          "title": "เว็บไซต์",
+          "description": "ลิงก์ไปยังเว็บไซต์ของแอปของคุณ",
+          "placeholder": "https://example.com"
+        },
+        "app_maker": {
+          "title": "ผู้สร้างแอป",
+          "description": "บุคคลหรือองค์กรที่สร้างแอปนี้"
+        },
+        "app_maker_error": "ต้องระบุชื่อผู้สร้าง",
+        "setup_url": {
+          "label": "URL ตั้งค่า",
+          "description": "ผู้ใช้จะถูกนำไปยัง URL นี้เมื่อพวกเขาติดตั้งแอป",
+          "placeholder": "https://example.com/setup"
+        },
+        "webhook_url": {
+          "label": "URL เว็บฮุก",
+          "description": "นี่คือที่ที่เราจะส่งเหตุการณ์และการอัปเดตเว็บฮุกจากเวิร์กสเปซที่ติดตั้งแอปของคุณ",
+          "placeholder": "https://example.com/webhook"
+        },
+        "webhook_secret": {
+          "label": "ความลับเว็บฮุก",
+          "description": "ความลับที่ใช้ยืนยันคำขอเว็บฮุกที่เข้ามา",
+          "placeholder": "ป้อนคีย์ลับแบบสุ่ม"
+        },
+        "redirect_uris": {
+          "label": "Redirect URI (คั่นด้วยเว้นวรรค)",
+          "description": "ผู้ใช้จะถูกนำไปยังเส้นทางนี้หลังจากยืนยันตัวตนกับ Plane แล้ว",
+          "placeholder": "https://example.com https://example.com/"
+        },
+        "app_available_description": "เชื่อมต่อเวิร์กสเปซ Plane เพื่อเริ่มใช้งาน",
+        "client_id_and_secret": "Client ID และ Secret",
+        "client_id_and_secret_description": "คัดลอกและบันทึกคีย์ลับนี้ใน Pages คุณจะไม่สามารถดูคีย์นี้ได้อีกหลังจากกด ปิด",
+        "client_id_and_secret_download": "คุณสามารถดาวน์โหลด CSV ที่มีคีย์นี้ได้จากที่นี่",
+        "application_id": "รหัสแอปพลิเคชัน",
+        "client_id": "Client ID",
+        "client_secret": "Client Secret",
+        "export_as_csv": "ส่งออกเป็น CSV",
+        "slug_already_exists": "Slug นี้มีอยู่แล้ว",
+        "failed_to_create_application": "สร้างแอปพลิเคชันไม่สำเร็จ",
+        "upload_logo": "อัปโหลดโลโก้",
+        "app_name_error": "ต้องระบุชื่อแอป",
+        "app_short_description_title": "คำอธิบายแบบสั้น",
+        "app_short_description_error": "ต้องระบุคำอธิบายแบบสั้นของแอป",
+        "app_description_error": "ต้องระบุคำอธิบายแอป",
+        "app_slug_title": "Slug ของแอป",
+        "app_slug_error": "ต้องระบุ Slug ของแอป",
+        "invalid_website_error": "เว็บไซต์ไม่ถูกต้อง",
+        "webhook_url_title": "URL เว็บฮุก",
+        "webhook_url_error": "ต้องระบุ URL เว็บฮุก",
+        "invalid_webhook_url_error": "URL เว็บฮุกไม่ถูกต้อง",
+        "redirect_uris_title": "Redirect URI",
+        "redirect_uris_error": "ต้องระบุ Redirect URI",
+        "invalid_redirect_uris_error": "Redirect URI ไม่ถูกต้อง",
+        "redirect_uris_description": "ป้อน URI ที่คั่นด้วยเว้นวรรคซึ่งแอปจะเปลี่ยนเส้นทางไปหลังจากผู้ใช้ยืนยันตัวตน เช่น https://example.com https://example.com/",
+        "authorized_javascript_origins_title": "Authorized Javascript Origins",
+        "authorized_javascript_origins_error": "ต้องระบุ Authorized Javascript Origins",
+        "invalid_authorized_javascript_origins_error": "Authorized Javascript Origins ไม่ถูกต้อง",
+        "authorized_javascript_origins_description": "ป้อน origin ที่คั่นด้วยเว้นวรรคซึ่งแอปจะได้รับอนุญาตให้ส่งคำขอ เช่น app.com example.com",
+        "create_app": "สร้างแอป",
+        "update_app": "อัปเดตแอป",
+        "build_your_own_app": "สร้างแอปของคุณเอง",
+        "edit_app_details": "แก้ไขรายละเอียดแอป",
+        "regenerate_client_secret_description": "สร้าง client secret ใหม่ หากคุณสร้าง secret ใหม่ คุณสามารถคัดลอกคีย์หรือดาวน์โหลดเป็นไฟล์ CSV ได้ทันที",
+        "regenerate_client_secret": "สร้าง client secret ใหม่",
+        "regenerate_client_secret_confirm_title": "แน่ใจหรือไม่ว่าต้องการสร้าง client secret ใหม่?",
+        "regenerate_client_secret_confirm_description": "แอปที่ใช้ secret นี้จะหยุดทำงาน คุณจะต้องอัปเดต secret ในแอปนั้น",
+        "regenerate_client_secret_confirm_cancel": "ยกเลิก",
+        "regenerate_client_secret_confirm_regenerate": "สร้างใหม่",
+        "read_only_access_to_workspace": "การเข้าถึงเวิร์กสเปซของคุณแบบอ่านอย่างเดียว",
+        "write_access_to_workspace": "การเข้าถึงเวิร์กสเปซของคุณแบบเขียนได้",
+        "read_only_access_to_user_profile": "การเข้าถึงโปรไฟล์ผู้ใช้ของคุณแบบอ่านอย่างเดียว",
+        "write_access_to_user_profile": "การเข้าถึงโปรไฟล์ผู้ใช้ของคุณแบบเขียนได้",
+        "connect_app_to_workspace": "เชื่อมต่อ {app} กับเวิร์กสเปซ {workspace} ของคุณ",
+        "user_permissions": "สิทธิ์ของผู้ใช้",
+        "user_permissions_description": "สิทธิ์ของผู้ใช้ใช้เพื่อให้สิทธิ์การเข้าถึงโปรไฟล์ของผู้ใช้",
+        "workspace_permissions": "สิทธิ์ของเวิร์กสเปซ",
+        "workspace_permissions_description": "สิทธิ์ของเวิร์กสเปซใช้เพื่อให้สิทธิ์การเข้าถึงเวิร์กสเปซ",
+        "with_the_permissions": "พร้อมสิทธิ์",
+        "app_consent_title": "{app} กำลังขอเข้าถึงเวิร์กสเปซและโปรไฟล์ Plane ของคุณ",
+        "choose_workspace_to_connect_app_with": "เลือกเวิร์กสเปซที่จะเชื่อมต่อแอปด้วย",
+        "app_consent_workspace_permissions_title": "{app} ต้องการ",
+        "app_consent_user_permissions_title": "{app} ยังสามารถขอสิทธิ์ของผู้ใช้สำหรับทรัพยากรต่อไปนี้ได้ สิทธิ์เหล่านี้จะถูกร้องขอและอนุญาตโดยผู้ใช้เท่านั้น",
+        "app_consent_accept_title": "การยอมรับหมายความว่าคุณ",
+        "app_consent_accept_1": "อนุญาตให้แอปเข้าถึงข้อมูล Plane ของคุณได้ทุกที่ที่คุณใช้แอปนี้ ทั้งภายในและภายนอก Plane",
+        "app_consent_accept_2": "ยอมรับนโยบายความเป็นส่วนตัวและข้อกำหนดการใช้งานของ {app}",
+        "accepting": "กำลังยอมรับ...",
+        "accept": "ยอมรับ",
+        "categories": "หมวดหมู่",
+        "select_app_categories": "เลือกหมวดหมู่แอป",
+        "categories_title": "หมวดหมู่",
+        "categories_error": "ต้องระบุหมวดหมู่",
+        "invalid_categories_error": "หมวดหมู่ไม่ถูกต้อง",
+        "categories_description": "เลือกหมวดหมู่ที่อธิบายแอปได้ดีที่สุด",
+        "supported_plans": "แผนที่รองรับ",
+        "supported_plans_description": "เลือกแผนของเวิร์กสเปซที่สามารถติดตั้งแอปพลิเคชันนี้ได้ ปล่อยว่างเพื่ออนุญาตทุกแผน",
+        "select_plans": "เลือกแผน",
+        "privacy_policy_url_title": "URL นโยบายความเป็นส่วนตัว",
+        "privacy_policy_url_error": "ต้องระบุ URL นโยบายความเป็นส่วนตัว",
+        "invalid_privacy_policy_url_error": "URL นโยบายความเป็นส่วนตัวไม่ถูกต้อง",
+        "terms_of_service_url_title": "URL ข้อกำหนดการให้บริการ",
+        "terms_of_service_url_error": "ต้องระบุ URL ข้อกำหนดการให้บริการ",
+        "invalid_terms_of_service_url_error": "URL ข้อกำหนดการให้บริการไม่ถูกต้อง",
+        "support_url_title": "URL การสนับสนุน",
+        "support_url_error": "ต้องระบุ URL การสนับสนุน",
+        "invalid_support_url_error": "URL การสนับสนุนไม่ถูกต้อง",
+        "video_url_title": "URL วิดีโอ",
+        "video_url_error": "ต้องระบุ URL วิดีโอ",
+        "invalid_video_url_error": "URL วิดีโอไม่ถูกต้อง",
+        "setup_url_error": "ต้องระบุ URL ตั้งค่า",
+        "invalid_setup_url_error": "URL ตั้งค่าไม่ถูกต้อง",
+        "configuration_url_title": "URL การกำหนดค่า",
+        "configuration_url_error": "ต้องระบุ URL การกำหนดค่า",
+        "invalid_configuration_url_error": "URL การกำหนดค่าไม่ถูกต้อง",
+        "contact_email_title": "อีเมลติดต่อ",
+        "contact_email_error": "ต้องระบุอีเมลติดต่อ",
+        "invalid_contact_email_error": "อีเมลติดต่อไม่ถูกต้อง",
+        "upload_attachments": "อัปโหลดไฟล์แนบ",
+        "uploading_images": "กำลังอัปโหลด {count} รูปภาพ{count, plural, one {} other {}}",
+        "drop_images_here": "วางรูปภาพที่นี่",
+        "click_to_upload_images": "คลิกเพื่ออัปโหลดรูปภาพ",
+        "invalid_file_or_exceeds_size_limit": "ไฟล์ไม่ถูกต้องหรือมีขนาดเกินกำหนด ({size} MB)",
+        "uploading": "กำลังอัปโหลด...",
+        "upload_and_save": "อัปโหลดและบันทึก",
+        "app_consent_no_access_title": "ขอติดตั้ง",
+        "app_consent_no_access_description": "แอปนี้สามารถติดตั้งได้ก็ต่อเมื่อผู้ดูแลเวิร์กสเปซติดตั้งเท่านั้น ติดต่อผู้ดูแลเวิร์กสเปซของคุณเพื่อดำเนินการต่อ",
+        "app_consent_unapproved_title": "แอปนี้ยังไม่ได้รับการตรวจสอบหรืออนุมัติจาก Plane",
+        "app_consent_unapproved_description": "โปรดตรวจสอบให้แน่ใจว่าคุณเชื่อถือแอปนี้ก่อนเชื่อมต่อกับเวิร์กสเปซของคุณ",
+        "go_to_app": "ไปที่แอป",
+        "enable_app_mentions": "เปิดใช้งานการกล่าวถึงแอป",
+        "enable_app_mentions_tooltip": "เมื่อเปิดใช้งานแล้ว ผู้ใช้สามารถกล่าวถึงหรือมอบหมายงานให้แอปพลิเคชันนี้ได้",
+        "scopes": "ขอบเขต",
+        "select_scopes": "เลือกขอบเขต",
+        "read_access_to": "การเข้าถึงแบบอ่านอย่างเดียวสำหรับ",
+        "write_access_to": "การเข้าถึงแบบเขียนได้สำหรับ",
+        "global_permission_expiration": "ขอบเขตแบบสากลกำลังจะหมดอายุในเร็ว ๆ นี้ ใช้ขอบเขตที่ละเอียดกว่าแทน เช่น ใช้ project:read แทนการอ่านแบบสากล",
+        "selected_scopes": "เลือกแล้ว {count} รายการ",
+        "scopes_and_permissions": "ขอบเขตและสิทธิ์",
+        "read": "อ่าน",
+        "write": "เขียน",
+        "scope_description": {
+          "projects": "การเข้าถึงโปรเจกต์และเอนทิตีที่เกี่ยวข้องกับโปรเจกต์ทั้งหมด",
+          "wiki": "การเข้าถึงวิกิและเอนทิตีที่เกี่ยวข้องกับวิกิทั้งหมด",
+          "workspaces": "การเข้าถึงเวิร์กสเปซและเอนทิตีที่เกี่ยวข้องกับเวิร์กสเปซทั้งหมด",
+          "stickies": "การเข้าถึง Stickies และเอนทิตีที่เกี่ยวข้องกับ Stickies ทั้งหมด",
+          "profile": "การเข้าถึงข้อมูลโปรไฟล์ผู้ใช้",
+          "agents": "การเข้าถึงเอเจนต์และเอนทิตีที่เกี่ยวข้องกับเอเจนต์ทั้งหมด",
+          "assets": "การเข้าถึงสินทรัพย์และเอนทิตีที่เกี่ยวข้องกับสินทรัพย์ทั้งหมด"
+        }
+      },
+      "plane-intelligence": {
+        "title": "Plane AI",
+        "heading": "Plane AI",
+        "description": "ดูงานของคุณฉลาดขึ้นและรวดเร็วขึ้นด้วย AI ที่เชื่อมต่อกับงานและฐานความรู้ของคุณโดยตรง "
+      },
+      "runners": {
+        "title": "Plane Runner",
+        "heading": "สคริปต์",
+        "new_script": "สคริปต์ใหม่",
+        "description": "ทำงานอัตโนมัติด้วยสคริปต์กำหนดเองและกฎระบบอัตโนมัติ"
+      }
+    },
+    "empty_state": {
+      "api_tokens": {
+        "title": "ยังไม่ได้สร้างโทเคนการเข้าถึง",
+        "description": "API ของ Plane สามารถใช้เพื่อเชื่อมข้อมูลของคุณใน Plane กับระบบภายนอกใดก็ได้ สร้างโทเคนเพื่อเริ่มต้น"
+      },
+      "webhooks": {
+        "title": "ยังไม่มีการเพิ่มเว็บฮุก",
+        "description": "สร้างเว็บฮุกเพื่อรับการอัปเดตแบบเรียลไทม์และดำเนินการอัตโนมัติ"
+      },
+      "exports": {
+        "title": "ยังไม่มีการส่งออก",
+        "description": "ทุกครั้งที่คุณส่งออก คุณจะมีสำเนาไว้อ้างอิงที่นี่ด้วย"
+      },
+      "imports": {
+        "title": "ยังไม่มีการนำเข้า",
+        "description": "ค้นหาการนำเข้าก่อนหน้าทั้งหมดของคุณที่นี่และดาวน์โหลดได้"
+      }
+    }
+  }
+}

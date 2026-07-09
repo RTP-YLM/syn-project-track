@@ -1,0 +1,115 @@
+{
+  "page_navigation_pane": {
+    "tabs": {
+      "outline": {
+        "label": "โครงร่าง",
+        "empty_state": {
+          "title": "ไม่มีหัวข้อ",
+          "description": "ลองเพิ่มหัวข้อในเพจนี้เพื่อให้แสดงที่นี่"
+        }
+      },
+      "info": {
+        "label": "ข้อมูล",
+        "document_info": {
+          "words": "คำ",
+          "characters": "ตัวอักษร",
+          "paragraphs": "ย่อหน้า",
+          "read_time": "เวลาที่ใช้อ่าน"
+        },
+        "actors_info": {
+          "edited_by": "แก้ไขโดย",
+          "created_by": "สร้างโดย"
+        },
+        "version_history": {
+          "label": "ประวัติเวอร์ชัน",
+          "current_version": "เวอร์ชันปัจจุบัน",
+          "highlight_changes": "ไฮไลต์การเปลี่ยนแปลง"
+        }
+      },
+      "assets": {
+        "label": "ไฟล์แนบ",
+        "download_button": "ดาวน์โหลด",
+        "empty_state": {
+          "title": "ไม่มีรูปภาพ",
+          "description": "เพิ่มรูปภาพเพื่อให้แสดงที่นี่"
+        }
+      },
+      "comments": {
+        "label": "ความคิดเห็น",
+        "empty_state": {
+          "title": "ไม่มีความคิดเห็น",
+          "description": "เพิ่มความคิดเห็นเพื่อให้แสดงที่นี่"
+        }
+      }
+    },
+    "toasts": {
+      "errors": {
+        "wrong_name": "ชื่อ Sticky ต้องมีความยาวไม่เกิน 100 ตัวอักษร",
+        "already_exists": "มี Sticky ที่ไม่มีรายละเอียดอยู่แล้ว"
+      },
+      "created": {
+        "title": "สร้าง Sticky แล้ว",
+        "message": "สร้าง Sticky สำเร็จแล้ว"
+      },
+      "not_created": {
+        "title": "สร้าง Sticky ไม่สำเร็จ",
+        "message": "ไม่สามารถสร้าง Sticky ได้"
+      },
+      "updated": {
+        "title": "อัปเดต Sticky แล้ว",
+        "message": "อัปเดต Sticky สำเร็จแล้ว"
+      },
+      "not_updated": {
+        "title": "อัปเดต Sticky ไม่สำเร็จ",
+        "message": "ไม่สามารถอัปเดต Sticky ได้"
+      },
+      "removed": {
+        "title": "นำ Sticky ออกแล้ว",
+        "message": "นำ Sticky ออกสำเร็จแล้ว"
+      },
+      "not_removed": {
+        "title": "นำ Sticky ออกไม่สำเร็จ",
+        "message": "ไม่สามารถนำ Sticky ออกได้"
+      }
+    },
+    "open_button": "เปิดแผงนำทาง",
+    "close_button": "ปิดแผงนำทาง",
+    "outline_floating_button": "เปิดโครงร่าง"
+  },
+  "page_actions": {
+    "move_page": {
+      "submit_button": {
+        "default": "ย้าย",
+        "loading": "กำลังย้าย"
+      },
+      "cannot_move_to_teamspace": "ไม่สามารถย้ายเพจส่วนตัวและเพจที่แชร์ไปยังทีมสเปซได้",
+      "placeholders": {
+        "workspace_to_all": "ค้นหาโปรเจกต์และทีมสเปซ",
+        "workspace_to_project": "ค้นหาโปรเจกต์",
+        "project_to_all": "ค้นหาโปรเจกต์และทีมสเปซ",
+        "project_to_project": "ค้นหาโปรเจกต์",
+        "project_to_all_with_wiki": "ค้นหาคอลเลกชันวิกิ โปรเจกต์ และทีมสเปซ",
+        "project_to_project_with_wiki": "ค้นหาคอลเลกชันวิกิและโปรเจกต์"
+      },
+      "toasts": {
+        "success": {
+          "title": "สำเร็จ!",
+          "message": "ย้ายเพจเรียบร้อยแล้ว"
+        },
+        "error": {
+          "title": "ข้อผิดพลาด!",
+          "message": "ไม่สามารถย้ายเพจได้ กรุณาลองใหม่อีกครั้งในภายหลัง"
+        },
+        "collection_error": {
+          "title": "ย้ายไปยังวิกิแล้ว",
+          "message": "ย้ายเพจไปยังวิกิแล้ว แต่ไม่สามารถเพิ่มลงในคอลเลกชันที่เลือกได้ เพจยังคงอยู่ในหมวดทั่วไป"
+        }
+      }
+    },
+    "remove_from_collection": {
+      "label": "ลบออกจากคอลเลกชัน",
+      "success_message": "ลบเพจออกจากคอลเลกชันแล้ว",
+      "error_message": "ไม่สามารถลบเพจออกจากคอลเลกชันได้ กรุณาลองใหม่อีกครั้ง"
+    }
+  }
+}

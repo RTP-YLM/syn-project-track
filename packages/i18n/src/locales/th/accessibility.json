@@ -1,0 +1,34 @@
+{
+  "aria_labels": {
+    "projects_sidebar": {
+      "workspace_logo": "โลโก้เวิร์กสเปซ",
+      "open_workspace_switcher": "เปิดตัวสลับเวิร์กสเปซ",
+      "open_user_menu": "เปิดเมนูผู้ใช้",
+      "open_command_palette": "เปิดแผงคำสั่ง",
+      "open_extended_sidebar": "เปิดแถบด้านข้างแบบขยาย",
+      "close_extended_sidebar": "ปิดแถบด้านข้างแบบขยาย",
+      "create_favorites_folder": "สร้างโฟลเดอร์รายการโปรด",
+      "open_folder": "เปิดโฟลเดอร์",
+      "close_folder": "ปิดโฟลเดอร์",
+      "open_favorites_menu": "เปิดเมนูรายการโปรด",
+      "close_favorites_menu": "ปิดเมนูรายการโปรด",
+      "enter_folder_name": "ป้อนชื่อโฟลเดอร์",
+      "create_new_project": "สร้างโปรเจกต์ใหม่",
+      "open_projects_menu": "เปิดเมนูโปรเจกต์",
+      "close_projects_menu": "ปิดเมนูโปรเจกต์",
+      "toggle_quick_actions_menu": "สลับเมนูการดำเนินการด่วน",
+      "open_project_menu": "เปิดเมนูโปรเจกต์",
+      "close_project_menu": "ปิดเมนูโปรเจกต์",
+      "collapse_sidebar": "ย่อแถบด้านข้าง",
+      "expand_sidebar": "ขยายแถบด้านข้าง",
+      "edition_badge": "เปิดหน้าต่างแผนแบบชำระเงิน"
+    },
+    "auth_forms": {
+      "clear_email": "ล้างอีเมล",
+      "show_password": "แสดงรหัสผ่าน",
+      "hide_password": "ซ่อนรหัสผ่าน",
+      "close_alert": "ปิดการแจ้งเตือน",
+      "close_popover": "ปิดป็อปโอเวอร์"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "inbox_issue": {
+    "status": {
+      "pending": {
+        "title": "รอดำเนินการ",
+        "description": "รอดำเนินการ"
+      },
+      "declined": {
+        "title": "ปฏิเสธแล้ว",
+        "description": "ปฏิเสธแล้ว"
+      },
+      "snoozed": {
+        "title": "เลื่อนไว้",
+        "description": "อีก {days, plural, one{# วัน} other{# วัน}}"
+      },
+      "accepted": {
+        "title": "ยอมรับแล้ว",
+        "description": "ยอมรับแล้ว"
+      },
+      "duplicate": {
+        "title": "รายการซ้ำ",
+        "description": "รายการซ้ำ"
+      }
+    },
+    "modals": {
+      "decline": {
+        "title": "ปฏิเสธงาน",
+        "content": "คุณแน่ใจหรือไม่ว่าต้องการปฏิเสธงาน {value}?"
+      },
+      "delete": {
+        "title": "ลบงาน",
+        "content": "คุณแน่ใจหรือไม่ว่าต้องการลบงาน {value}?",
+        "success": "ลบงานสำเร็จแล้ว"
+      }
+    },
+    "errors": {
+      "snooze_permission": "เฉพาะผู้ดูแลโปรเจกต์เท่านั้นที่สามารถเลื่อน/ยกเลิกการเลื่อนงานได้",
+      "accept_permission": "เฉพาะผู้ดูแลโปรเจกต์เท่านั้นที่สามารถยอมรับงานได้",
+      "decline_permission": "เฉพาะผู้ดูแลโปรเจกต์เท่านั้นที่สามารถปฏิเสธงานได้"
+    },
+    "actions": {
+      "accept": "ยอมรับ",
+      "decline": "ปฏิเสธ",
+      "snooze": "เลื่อน",
+      "unsnooze": "ยกเลิกการเลื่อน",
+      "copy": "คัดลอกลิงก์งาน",
+      "delete": "ลบ",
+      "open": "เปิดงาน",
+      "mark_as_duplicate": "ทำเครื่องหมายว่าเป็นรายการซ้ำ",
+      "move": "ย้าย {value} ไปยังงานของโปรเจกต์"
+    },
+    "source": {
+      "in-app": "ในแอป"
+    },
+    "order_by": {
+      "created_at": "สร้างเมื่อ",
+      "updated_at": "อัปเดตเมื่อ",
+      "id": "ไอดี"
+    },
+    "label": "Intake",
+    "page_label": "{workspace} - Intake",
+    "modal": {
+      "title": "สร้างงาน Intake"
+    },
+    "tabs": {
+      "open": "เปิดอยู่",
+      "closed": "ปิดแล้ว"
+    },
+    "empty_state": {
+      "sidebar_open_tab": {
+        "title": "ไม่มีงานที่เปิดอยู่",
+        "description": "ค้นหางานที่เปิดอยู่ได้ที่นี่ สร้างงานใหม่"
+      },
+      "sidebar_closed_tab": {
+        "title": "ไม่มีงานที่ปิดแล้ว",
+        "description": "งานทั้งหมดไม่ว่าจะถูกยอมรับหรือปฏิเสธจะพบได้ที่นี่"
+      },
+      "sidebar_filter": {
+        "title": "ไม่พบงานที่ตรงกัน",
+        "description": "ไม่มีงานที่ตรงกับตัวกรองที่ใช้ใน Intake สร้างงานใหม่"
+      },
+      "detail": {
+        "title": "เลือกงานเพื่อดูรายละเอียด"
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "attachmentComponent": {
+    "uploader": {
+      "drag_and_drop": "วางไฟล์ที่นี่หรือคลิกเพื่ออัปโหลด"
+    },
+    "errors": {
+      "file_too_large": {
+        "title": "ไฟล์มีขนาดใหญ่เกินไป",
+        "description": "ขนาดสูงสุดต่อไฟล์คือ {maxFileSize}MB"
+      },
+      "unsupported_file_type": {
+        "title": "ไม่รองรับประเภทไฟล์นี้",
+        "description": "ดูรูปแบบที่รองรับ"
+      },
+      "default": {
+        "title": "อัปโหลดล้มเหลว",
+        "description": "เกิดข้อผิดพลาดบางอย่าง กรุณาลองใหม่อีกครั้ง"
+      }
+    },
+    "upgrade": {
+      "description": "อัปเกรดแพ็กเกจของคุณเพื่อดูไฟล์แนบนี้"
+    },
+    "aria": {
+      "click_to_upload": "คลิกเพื่ออัปโหลดไฟล์แนบ"
+    }
+  },
+  "externalEmbedComponent": {
+    "block_menu": {
+      "convert_to_embed": "แปลงเป็นการฝัง",
+      "convert_to_link": "แปลงเป็นลิงก์",
+      "convert_to_richcard": "แปลงเป็นการ์ดแบบ Rich Card"
+    },
+    "placeholder": {
+      "insert_embed": "แทรกลิงก์ฝังที่คุณต้องการที่นี่ เช่น วิดีโอ YouTube, ดีไซน์ Figma และอื่น ๆ",
+      "link": "ป้อนหรือวางลิงก์"
+    },
+    "input_modal": {
+      "embed": "ฝัง",
+      "works_with_links": "ใช้งานได้กับ YouTube, Figma, Google Docs และอื่น ๆ"
+    },
+    "error": {
+      "not_valid_link": "กรุณาป้อน URL ที่ถูกต้อง"
+    }
+  },
+  "ai_block": {
+    "content": {
+      "placeholder": "อธิบายเนื้อหาของบล็อกนี้",
+      "generated_here": "เนื้อหาที่สร้างโดย AI จะปรากฏที่นี่"
+    },
+    "block_types": {
+      "placeholder": "เลือกประเภทบล็อก",
+      "summarize_page": "สรุปเพจ",
+      "custom_prompt": "พรอมต์กำหนดเอง"
+    },
+    "actions": {
+      "discard": "ละทิ้ง",
+      "generate": "สร้าง",
+      "generating": "กำลังสร้าง",
+      "rewriting": "กำลังเขียนใหม่",
+      "rewrite": "เขียนใหม่",
+      "use_this": "ใช้ข้อความนี้",
+      "refine": "ปรับปรุง"
+    }
+  }
+}

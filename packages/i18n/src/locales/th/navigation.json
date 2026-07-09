@@ -1,0 +1,34 @@
+{
+  "command_k": {
+    "empty_state": {
+      "search": {
+        "title": "ไม่พบผลลัพธ์"
+      }
+    }
+  },
+  "sidebar": {
+    "stickies": "Stickies",
+    "your_work": "งานของคุณ",
+    "projects": "โปรเจกต์",
+    "pages": "เพจ",
+    "new_work_item": "งานใหม่",
+    "home": "หน้าแรก",
+    "inbox": "กล่องข้อความ",
+    "workspace": "เวิร์กสเปซ",
+    "views": "มุมมอง",
+    "analytics": "การวิเคราะห์",
+    "work_items": "งาน",
+    "cycles": "ไซเคิล",
+    "modules": "โมดูล",
+    "intake": "Intake",
+    "drafts": "ฉบับร่าง",
+    "favorites": "รายการโปรด",
+    "pro": "Pro",
+    "upgrade": "อัปเกรด",
+    "pi_chat": "Plane AI",
+    "epics": "เอพิก",
+    "upgrade_plan": "อัปเกรดแพ็กเกจ",
+    "plane_pro": "Plane Pro",
+    "business": "Business"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "wiki_collections": {
+    "predefined": {
+      "general": "ทั่วไป",
+      "private": "ส่วนตัว",
+      "shared": "แชร์แล้ว",
+      "archived": "เก็บถาวรแล้ว"
+    },
+    "fallback_name": "คอลเลกชัน",
+    "form": {
+      "name_required": "ต้องระบุชื่อคอลเลกชัน",
+      "name_max_length": "ชื่อคอลเลกชันต้องมีความยาวน้อยกว่า 255 ตัวอักษร",
+      "name_placeholder_create": "ตั้งชื่อให้คอลเลกชัน",
+      "name_placeholder_edit": "ชื่อคอลเลกชัน"
+    },
+    "create_modal": {
+      "title": "สร้างคอลเลกชัน",
+      "submit": "สร้างคอลเลกชัน"
+    },
+    "edit_modal": {
+      "title": "แก้ไขคอลเลกชัน"
+    },
+    "delete_modal": {
+      "title": "ลบคอลเลกชัน",
+      "page_count": "คอลเลกชันนี้มี {pageCount} {pageCount, plural, one {เพจ} other {เพจ}} เลือกว่าจะจัดการกับเพจเหล่านั้นอย่างไร",
+      "transfer_title": "ย้ายเพจและลบคอลเลกชัน",
+      "transfer_description": "ย้ายเพจทั้งหมดไปยังคอลเลกชันอื่นก่อนลบ เพจและสิทธิ์การเข้าถึงจะยังคงอยู่",
+      "transfer_warning": "เพจที่ย้ายจะรับสิทธิ์การเข้าถึงตามคอลเลกชันที่เลือก",
+      "transfer_target_label": "ย้ายเพจไปยัง",
+      "transfer_target_placeholder": "เลือกคอลเลกชัน",
+      "delete_with_pages_title": "ลบคอลเลกชันพร้อมเพจ",
+      "delete_with_pages_description": "ลบคอลเลกชันและเพจทั้งหมดในนั้นอย่างถาวร การกระทำนี้ไม่สามารถย้อนกลับได้",
+      "submit": "ลบคอลเลกชัน"
+    },
+    "header": {
+      "add_page": "เพิ่มเพจ"
+    },
+    "menu": {
+      "create_new_page": "สร้างเพจใหม่",
+      "add_existing_page": "เพิ่มเพจที่มีอยู่",
+      "edit_collection": "แก้ไขคอลเลกชัน",
+      "collection_options": "ตัวเลือกคอลเลกชัน"
+    },
+    "add_existing_page_modal": {
+      "search_placeholder": "ค้นหาเพจ",
+      "success_message": "เพิ่ม {count} {count, plural, one {เพจ} other {เพจ}} ไปยังคอลเลกชันแล้ว",
+      "error_message": "ไม่สามารถย้ายเพจได้ กรุณาลองใหม่อีกครั้ง",
+      "no_pages_found": "ไม่พบเพจที่ตรงกับการค้นหาของคุณ",
+      "no_pages_available": "ไม่มีเพจที่สามารถย้ายได้",
+      "submit": "ย้าย"
+    },
+    "list": {
+      "invite_only": "เชิญเท่านั้น",
+      "remove_error": "นำเพจออกจากคอลเลกชันไม่สำเร็จ",
+      "no_matching_pages": "ไม่พบเพจที่ตรงกัน",
+      "remove_search_criteria": "ลบเงื่อนไขการค้นหาเพื่อดูเพจทั้งหมด",
+      "remove_filters": "ลบตัวกรองเพื่อดูเพจทั้งหมด",
+      "no_pages_title": "ยังไม่มีเพจ",
+      "no_pages_description": "คอลเลกชันนี้ยังไม่มีเพจใด ๆ ในขณะนี้",
+      "untitled": "ไม่มีชื่อ",
+      "restricted_access": "จำกัดการเข้าถึง",
+      "collapse_page": "ย่อเพจ",
+      "expand_page": "ขยายเพจ",
+      "page_actions": "การดำเนินการกับเพจ",
+      "page_link_copied": "คัดลอกลิงก์เพจไปยังคลิปบอร์ดแล้ว",
+      "columns": {
+        "page_name": "ชื่อเพจ",
+        "owner": "เจ้าของ",
+        "nested_pages": "เพจซ้อน",
+        "last_activity": "กิจกรรมล่าสุด",
+        "actions": "การดำเนินการ"
+      }
+    },
+    "toasts": {
+      "created": "สร้างคอลเลกชันสำเร็จแล้ว",
+      "create_error": "ไม่สามารถสร้างคอลเลกชันได้ กรุณาลองใหม่อีกครั้ง",
+      "renamed": "เปลี่ยนชื่อคอลเลกชันสำเร็จแล้ว",
+      "rename_error": "ไม่สามารถอัปเดตคอลเลกชันได้ กรุณาลองใหม่อีกครั้ง",
+      "transferred_deleted": "ย้ายเพจและลบคอลเลกชันแล้ว",
+      "deleted_with_pages": "ลบคอลเลกชันและเพจในนั้นแล้ว",
+      "delete_error": "ไม่สามารถลบคอลเลกชันได้ กรุณาลองใหม่อีกครั้ง",
+      "target_required": "กรุณาเลือกคอลเลกชันที่จะย้ายเพจไป",
+      "create_page_error": "ไม่สามารถสร้างเพจได้ กรุณาลองใหม่อีกครั้ง",
+      "create_page_in_collection_error": "ไม่สามารถสร้างหรือเพิ่มเพจไปยังคอลเลกชันได้ กรุณาลองใหม่อีกครั้ง",
+      "collection_link_copied": "คัดลอกลิงก์คอลเลกชันไปยังคลิปบอร์ดแล้ว"
+    }
+  },
+  "wiki": {
+    "upgrade_flow": {
+      "title": "อัปเกรดเพื่อปลดล็อก Wiki",
+      "description": "ปลดล็อกเพจสาธารณะ ประวัติเวอร์ชัน เพจที่แชร์ การทำงานร่วมกันแบบเรียลไทม์ และเพจระดับเวิร์กสเปซสำหรับวิกิ เอกสารทั้งบริษัท และคลังความรู้ ด้วย Plane Pro",
+      "upgrade_button": {
+        "text": "อัปเกรด"
+      },
+      "learn_more_button": {
+        "text": "เรียนรู้เพิ่มเติม"
+      },
+      "download_button": {
+        "text": "ดาวน์โหลดข้อมูล",
+        "loading": "กำลังดาวน์โหลด"
+      },
+      "tabs": {
+        "nested_pages": "เพจซ้อน",
+        "add_embeds": "เพิ่มการฝัง",
+        "publish_pages": "เผยแพร่เพจ",
+        "comments": "ความคิดเห็น"
+      }
+    },
+    "nested_pages_download_banner": {
+      "title": "เพจซ้อนต้องใช้แพ็กเกจแบบชำระเงิน อัปเกรดเพื่อปลดล็อก"
+    }
+  }
+}

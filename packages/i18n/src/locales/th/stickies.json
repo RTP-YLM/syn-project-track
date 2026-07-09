@@ -1,0 +1,59 @@
+{
+  "stickies": {
+    "title": "Sticky ของคุณ",
+    "placeholder": "คลิกเพื่อพิมพ์ที่นี่",
+    "all": "Sticky ทั้งหมด",
+    "no-data": "จดไอเดีย บันทึกแรงบันดาลใจ หรือบันทึกความคิดที่ผุดขึ้นมา เพิ่ม Sticky เพื่อเริ่มต้น",
+    "add": "เพิ่ม Sticky",
+    "search_placeholder": "ค้นหาด้วยชื่อเรื่อง",
+    "delete": "ลบ Sticky",
+    "delete_confirmation": "คุณแน่ใจหรือไม่ว่าต้องการลบ Sticky นี้?",
+    "empty_state": {
+      "simple": "จดไอเดีย บันทึกแรงบันดาลใจ หรือบันทึกความคิดที่ผุดขึ้นมา เพิ่ม Sticky เพื่อเริ่มต้น",
+      "general": {
+        "title": "Stickies คือโน้ตด่วนและสิ่งที่ต้องทำที่คุณจดไว้ในทันที",
+        "description": "จับความคิดและไอเดียของคุณได้อย่างง่ายดายด้วยการสร้าง Sticky ที่เข้าถึงได้ทุกที่ทุกเวลา",
+        "primary_button": {
+          "text": "เพิ่ม Sticky"
+        }
+      },
+      "search": {
+        "title": "ไม่พบ Sticky ที่ตรงกัน",
+        "description": "ลองใช้คำอื่น หรือแจ้งให้เราทราบ\nหากคุณแน่ใจว่าคำค้นหาของคุณถูกต้อง ",
+        "primary_button": {
+          "text": "เพิ่ม Sticky"
+        }
+      }
+    },
+    "toasts": {
+      "errors": {
+        "wrong_name": "ชื่อ Sticky ต้องมีความยาวไม่เกิน 100 ตัวอักษร",
+        "already_exists": "มี Sticky ที่ไม่มีรายละเอียดอยู่แล้ว"
+      },
+      "created": {
+        "title": "สร้าง Sticky แล้ว",
+        "message": "สร้าง Sticky สำเร็จแล้ว"
+      },
+      "not_created": {
+        "title": "สร้าง Sticky ไม่สำเร็จ",
+        "message": "ไม่สามารถสร้าง Sticky ได้"
+      },
+      "updated": {
+        "title": "อัปเดต Sticky แล้ว",
+        "message": "อัปเดต Sticky สำเร็จแล้ว"
+      },
+      "not_updated": {
+        "title": "อัปเดต Sticky ไม่สำเร็จ",
+        "message": "ไม่สามารถอัปเดต Sticky ได้"
+      },
+      "removed": {
+        "title": "นำ Sticky ออกแล้ว",
+        "message": "นำ Sticky ออกสำเร็จแล้ว"
+      },
+      "not_removed": {
+        "title": "นำ Sticky ออกไม่สำเร็จ",
+        "message": "ไม่สามารถนำ Sticky ออกได้"
+      }
+    }
+  }
+}

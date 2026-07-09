@@ -1,0 +1,273 @@
+{
+  "automations": {
+    "settings": {
+      "title": "ระบบอัตโนมัติที่กำหนดเอง",
+      "create_automation": "สร้างระบบอัตโนมัติ"
+    },
+    "scope": {
+      "label": "ขอบเขต",
+      "run_on": "ทำงานบน"
+    },
+    "trigger": {
+      "label": "ตัวกระตุ้น",
+      "add_trigger": "เพิ่มตัวกระตุ้น",
+      "sidebar_header": "การตั้งค่าตัวกระตุ้น",
+      "input_label": "อะไรคือตัวกระตุ้นสำหรับระบบอัตโนมัตินี้?",
+      "input_placeholder": "เลือกตัวเลือก",
+      "section_plane_events": "เหตุการณ์ของ Plane",
+      "section_time_based": "ตามช่วงเวลา",
+      "fixed_schedule": "กำหนดการคงที่",
+      "schedule": {
+        "frequency": "ความถี่",
+        "select_day": "เลือกวัน",
+        "day_of_month": "วันในเดือน",
+        "monthly_every": "ทุก",
+        "monthly_day_aria": "วันที่ {day}",
+        "time": "เวลา",
+        "hour": "ชั่วโมง",
+        "minute": "นาที",
+        "hour_suffix": "ชม.",
+        "minute_suffix": "นาที",
+        "am": "AM",
+        "pm": "PM",
+        "timezone": "เขตเวลา",
+        "timezone_placeholder": "เลือกเขตเวลา",
+        "frequency_daily": "รายวัน",
+        "frequency_weekly": "รายสัปดาห์",
+        "frequency_monthly": "รายเดือน",
+        "on": "ใน",
+        "validation_weekly_day_required": "เลือกอย่างน้อยหนึ่งวันในสัปดาห์",
+        "validation_monthly_date_required": "เลือกวันในเดือน",
+        "main_content_schedule_summary_daily": "ทุกวันเวลา {time} ({timezone})",
+        "main_content_schedule_summary_weekly": "ทุกสัปดาห์ในวัน {days} เวลา {time} ({timezone})",
+        "main_content_schedule_summary_monthly": "ทุกเดือนในวันที่ {day} เวลา {time} ({timezone})",
+        "schedule_mode": "โหมดกำหนดการ",
+        "schedule_mode_fixed": "คงที่",
+        "schedule_mode_cron": "Cron",
+        "cron_expression_label": "ป้อนนิพจน์ Cron",
+        "cron_expression_placeholder": "0 9 * * 1-5",
+        "cron_invalid": "นิพจน์ Cron ไม่ถูกต้อง",
+        "cron_preview": "นิพจน์ Cron นี้ทำงาน \"{description}\"",
+        "main_content_cron_summary": "{description} ({timezone})"
+      },
+      "button": {
+        "previous": "ย้อนกลับ",
+        "next": "เพิ่มการดำเนินการ"
+      },
+      "warning": {
+        "disabled_trigger_switching": "คุณไม่สามารถเปลี่ยนประเภทตัวกระตุ้นได้หลังจากสร้างแล้ว"
+      }
+    },
+    "condition": {
+      "label": "เงื่อนไข",
+      "add_condition": "เพิ่มเงื่อนไข",
+      "adding_condition": "กำลังเพิ่มเงื่อนไข"
+    },
+    "action": {
+      "label": "การดำเนินการ",
+      "add_action": "เพิ่มการดำเนินการ",
+      "sidebar_header": "การดำเนินการ",
+      "input_label": "ระบบอัตโนมัตินี้ทำอะไร?",
+      "input_placeholder": "เลือกตัวเลือก",
+      "handler_name": {
+        "add_comment": "เพิ่มความคิดเห็น",
+        "change_property": "เปลี่ยนคุณสมบัติ",
+        "run_script": "รันสคริปต์"
+      },
+      "configuration": {
+        "label": "การกำหนดค่า",
+        "change_property": {
+          "placeholders": {
+            "property_name": "เลือกคุณสมบัติ",
+            "change_type": "เลือก",
+            "property_value_select": "{count, plural, one{เลือกค่า} other{เลือกค่า}}",
+            "property_value_select_date": "เลือกวันที่"
+          },
+          "validation": {
+            "property_name_required": "ต้องระบุชื่อคุณสมบัติ",
+            "change_type_required": "ต้องระบุประเภทการเปลี่ยนแปลง",
+            "property_value_required": "ต้องระบุค่าคุณสมบัติ"
+          }
+        }
+      },
+      "comment_block": {
+        "title": "เพิ่มความคิดเห็น"
+      },
+      "run_script_block": {
+        "title": "รันสคริปต์"
+      },
+      "change_property_block": {
+        "title": "เปลี่ยนคุณสมบัติ"
+      },
+      "validation": {
+        "delete_only_action": "ปิดใช้งานระบบอัตโนมัติก่อนลบการดำเนินการเดียวของระบบ"
+      }
+    },
+    "conjunctions": {
+      "and": "และ",
+      "or": "หรือ",
+      "if": "ถ้า",
+      "then": "แล้ว"
+    },
+    "enable": {
+      "alert": "กด 'เปิดใช้งาน' เมื่อระบบอัตโนมัติของคุณเสร็จสมบูรณ์ เมื่อเปิดใช้งานแล้ว ระบบอัตโนมัติจะพร้อมทำงาน",
+      "validation": {
+        "required": "ระบบอัตโนมัติต้องมีตัวกระตุ้นและการดำเนินการอย่างน้อยหนึ่งรายการจึงจะเปิดใช้งานได้"
+      }
+    },
+    "delete": {
+      "validation": {
+        "enabled": "ต้องปิดใช้งานระบบอัตโนมัติก่อนที่จะลบ"
+      }
+    },
+    "table": {
+      "title": "ชื่อระบบอัตโนมัติ",
+      "scope": "ขอบเขต",
+      "projects": "โปรเจกต์",
+      "last_run_on": "รันล่าสุดเมื่อ",
+      "created_on": "สร้างเมื่อ",
+      "last_updated_on": "อัปเดตล่าสุดเมื่อ",
+      "last_run_status": "สถานะการรันล่าสุด",
+      "average_duration": "ระยะเวลาเฉลี่ย",
+      "owner": "เจ้าของ",
+      "executions": "การรัน"
+    },
+    "create_modal": {
+      "heading": {
+        "create": "สร้างระบบอัตโนมัติ",
+        "update": "อัปเดตระบบอัตโนมัติ"
+      },
+      "title": {
+        "placeholder": "ตั้งชื่อระบบอัตโนมัติของคุณ",
+        "required_error": "ต้องระบุชื่อ"
+      },
+      "description": {
+        "placeholder": "อธิบายระบบอัตโนมัติของคุณ"
+      },
+      "submit_button": {
+        "create": "สร้างระบบอัตโนมัติ",
+        "update": "อัปเดตระบบอัตโนมัติ"
+      }
+    },
+    "delete_modal": {
+      "heading": "ลบระบบอัตโนมัติ"
+    },
+    "activity": {
+      "filters": {
+        "show_fails": "แสดงรายการที่ล้มเหลว",
+        "all": "ทั้งหมด",
+        "only_activity": "เฉพาะกิจกรรม",
+        "only_run_history": "เฉพาะประวัติการรัน"
+      },
+      "run_history": {
+        "initiator": "ผู้เริ่มดำเนินการ"
+      }
+    },
+    "toasts": {
+      "create": {
+        "success": {
+          "title": "สำเร็จ!",
+          "message": "สร้างระบบอัตโนมัติสำเร็จแล้ว"
+        },
+        "error": {
+          "title": "เกิดข้อผิดพลาด!",
+          "message": "สร้างระบบอัตโนมัติไม่สำเร็จ"
+        }
+      },
+      "update": {
+        "success": {
+          "title": "สำเร็จ!",
+          "message": "อัปเดตระบบอัตโนมัติสำเร็จแล้ว"
+        },
+        "error": {
+          "title": "เกิดข้อผิดพลาด!",
+          "message": "อัปเดตระบบอัตโนมัติไม่สำเร็จ"
+        }
+      },
+      "enable": {
+        "success": {
+          "title": "สำเร็จ!",
+          "message": "เปิดใช้งานระบบอัตโนมัติสำเร็จแล้ว"
+        },
+        "error": {
+          "title": "เกิดข้อผิดพลาด!",
+          "message": "เปิดใช้งานระบบอัตโนมัติไม่สำเร็จ"
+        }
+      },
+      "disable": {
+        "success": {
+          "title": "สำเร็จ!",
+          "message": "ปิดใช้งานระบบอัตโนมัติสำเร็จแล้ว"
+        },
+        "error": {
+          "title": "เกิดข้อผิดพลาด!",
+          "message": "ปิดใช้งานระบบอัตโนมัติไม่สำเร็จ"
+        }
+      },
+      "delete": {
+        "success": {
+          "title": "ลบระบบอัตโนมัติแล้ว",
+          "message": "{name} ระบบอัตโนมัติ ถูกลบออกจากโปรเจกต์ของคุณแล้ว"
+        },
+        "error": {
+          "title": "เราไม่สามารถลบระบบอัตโนมัตินั้นในครั้งนี้ได้",
+          "message": "ลองลบอีกครั้งหรือกลับมาทำภายหลัง หากยังลบไม่ได้ โปรดติดต่อเรา"
+        }
+      },
+      "action": {
+        "create": {
+          "error": {
+            "title": "เกิดข้อผิดพลาด!",
+            "message": "สร้างการดำเนินการไม่สำเร็จ กรุณาลองใหม่อีกครั้ง!"
+          }
+        },
+        "update": {
+          "error": {
+            "title": "เกิดข้อผิดพลาด!",
+            "message": "อัปเดตการดำเนินการไม่สำเร็จ กรุณาลองใหม่อีกครั้ง!"
+          }
+        }
+      }
+    },
+    "empty_state": {
+      "no_automations": {
+        "title": "ยังไม่มีระบบอัตโนมัติให้แสดง",
+        "description": "ระบบอัตโนมัติช่วยให้คุณกำจัดงานที่ทำซ้ำ ๆ ได้ด้วยการตั้งตัวกระตุ้น เงื่อนไข และการดำเนินการ สร้างระบบหนึ่งเพื่อประหยัดเวลาและทำให้งานดำเนินไปอย่างราบรื่น"
+      },
+      "upgrade": {
+        "title": "ระบบอัตโนมัติ",
+        "description": "ระบบอัตโนมัติเป็นวิธีที่ช่วยทำงานในโปรเจกต์ของคุณโดยอัตโนมัติ",
+        "sub_description": "รับเวลาบริหารจัดการคืนมา 80% เมื่อคุณใช้ระบบอัตโนมัติ"
+      }
+    },
+    "global_automations": {
+      "project_select": {
+        "label": "เลือกโปรเจกต์ที่ต้องการให้ระบบอัตโนมัตินี้ทำงาน",
+        "all_projects": {
+          "label": "ทุกโปรเจกต์",
+          "description": "ระบบอัตโนมัติจะทำงานสำหรับทุกโปรเจกต์ในเวิร์กสเปซ"
+        },
+        "select_projects": {
+          "label": "เลือกโปรเจกต์",
+          "description": "ระบบอัตโนมัติจะทำงานสำหรับโปรเจกต์ที่เลือกในเวิร์กสเปซ",
+          "placeholder": "เลือกโปรเจกต์"
+        }
+      },
+      "settings": {
+        "sidebar_label": "ระบบอัตโนมัติ",
+        "title": "ระบบอัตโนมัติ",
+        "description": "สร้างมาตรฐานกระบวนการทั่วทั้งเวิร์กสเปซของคุณด้วยระบบอัตโนมัติระดับสากล"
+      },
+      "table": {
+        "scope": {
+          "global": "ทั้งหมด",
+          "project": {
+            "label": "โปรเจกต์",
+            "multiple": "หลายรายการ",
+            "all": "ทั้งหมด"
+          }
+        }
+      }
+    }
+  }
+}
