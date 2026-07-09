@@ -29,6 +29,9 @@ class LLMProvider:
     name: str = ""
     models: List[str] = []
     default_model: str = ""
+    # OpenAI-compatible base URL override. None means use the openai SDK's
+    # own default (https://api.openai.com/v1).
+    base_url: str | None = None
 
     @classmethod
     def get_config(cls) -> Dict[str, str | List[str]]:
@@ -66,10 +69,21 @@ class GeminiProvider(LLMProvider):
     default_model = "gemini-pro"
 
 
+class DeepSeekProvider(LLMProvider):
+    # DeepSeek exposes an OpenAI-compatible Chat Completions API, so the
+    # standard `openai` SDK works unmodified once `base_url` is overridden.
+    # https://api-docs.deepseek.com/
+    name = "DeepSeek"
+    base_url = "https://api.deepseek.com"
+    models = ["deepseek-chat", "deepseek-reasoner"]
+    default_model = "deepseek-chat"
+
+
 SUPPORTED_PROVIDERS = {
     "openai": OpenAIProvider,
     "anthropic": AnthropicProvider,
     "gemini": GeminiProvider,
+    "deepseek": DeepSeekProvider,
 }
 
 
@@ -128,7 +142,9 @@ def get_llm_response(task, prompt, api_key: str, model: str, provider: str) -> T
         if provider.lower() == "gemini":
             model = f"gemini/{model}"
 
-        client = OpenAI(api_key=api_key)
+        provider_cls = SUPPORTED_PROVIDERS.get(provider.lower())
+        base_url = provider_cls.base_url if provider_cls else None
+        client = OpenAI(api_key=api_key, base_url=base_url) if base_url else OpenAI(api_key=api_key)
         chat_completion = client.chat.completions.create(
             model=model, messages=[{"role": "user", "content": final_text}]
         )
