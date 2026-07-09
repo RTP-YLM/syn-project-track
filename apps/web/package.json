@@ -24,6 +24,7 @@
     "@fontsource-variable/inter": "catalog:",
     "@fontsource/ibm-plex-mono": "catalog:",
     "@fontsource/material-symbols-rounded": "catalog:",
+    "@fontsource-variable/noto-sans-thai": "catalog:",
     "@headlessui/react": "catalog:",
     "@plane/constants": "workspace:*",
     "@plane/editor": "workspace:*",

@@ -30,6 +30,7 @@ import { AppProvider } from "./provider";
 // fonts
 import "@fontsource-variable/inter";
 import interVariableWoff2 from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url";
+import "@fontsource-variable/noto-sans-thai";
 import "@fontsource/material-symbols-rounded";
 import "@fontsource/ibm-plex-mono";
 
